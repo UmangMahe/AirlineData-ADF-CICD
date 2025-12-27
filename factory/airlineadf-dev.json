@@ -1,0 +1,9 @@
+{
+	"name": "airlineadf-dev",
+	"location": "northeurope",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7daea523-f0b3-4421-8f18-676bccfb0f90",
+		"tenantId": "af5f20fd-f88b-499d-bd89-6f48c8982709"
+	}
+}
